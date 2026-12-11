@@ -136,6 +136,11 @@ See [docs/architecture.md](docs/architecture.md) for the why-direct-CI-V deep
 dive and the lock-fairness design. See [docs/protocol.md](docs/protocol.md)
 for the opcode table and the corrections vs other published implementations.
 
+## Thanks
+
+- Brandon Barclay (AK6MJ, [@bbarclay7](https://github.com/bbarclay7)) for v0.3.0: the correct CTCSS tone
+  format and TONE / TSQL commands, clean browser mic audio, transmit-only meters and the memory bank notes.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
